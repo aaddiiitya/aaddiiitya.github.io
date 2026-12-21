@@ -210,6 +210,9 @@ h1 span { display: block; text-wrap: balance; }
 .case dt { font-weight: 600; color: var(--muted); font-size: .8125rem; }
 .case strong { color: var(--ink); font-weight: 600; }
 
+.project-links { margin-top: 1rem; font-size: .875rem; font-weight: 600; }
+.project-links a { color: var(--accent); text-underline-offset: 3px; }
+
 /* TOOLKIT */
 .toolkit { background: var(--subtle); border-block: 1px solid var(--line); }
 .skill-groups { display: grid; gap: 1rem; }
